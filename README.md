@@ -111,28 +111,7 @@ Sometimes, the experiment itself is the fun part.
 
 ---
 
-## GitHub Activity
-
 <div align="center">
-
-<a href="https://github.com/BlockXe">
-  <img height="165"
-       src="https://github-readme-stats.vercel.app/api?username=BlockXe&show_icons=true&theme=transparent&hide_border=true"
-       alt="GitHub Stats" />
-  <img height="165"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=BlockXe&layout=compact&theme=transparent&hide_border=true"
-       alt="Top Languages" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<code>while (curiosity) { experiment(); }</code>
-
-<br><br>
 
 **Still learning. Still building. Still experimenting.**
 
