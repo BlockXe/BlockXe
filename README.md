@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./res/imgs/logo.png" alt="BlockXe Logo" height="240" />
+
 # BlockXe
 
 **System Programming · Minecraft Development · Experimental Projects**
@@ -30,7 +32,7 @@ namespace BlockXe {
 
 struct Developer {
     const char* languages[3] = {
-        "C/C++", "Java",
+        "C", "C++", "Java"
     };
 
     const char* interests[5] = {
