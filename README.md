@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # BlockXe
@@ -31,7 +30,7 @@ namespace BlockXe {
 
 struct Developer {
     const char* languages[3] = {
-        "C/C++", "Java", "Python"
+        "C/C++", "Java",
     };
 
     const char* interests[5] = {
@@ -59,7 +58,6 @@ struct Developer {
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 ### Platforms & Tools
@@ -69,7 +67,6 @@ struct Developer {
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white)
 
 ### Areas of Interest
@@ -80,75 +77,6 @@ struct Developer {
 - Network protocols and inter-process communication
 - Minecraft plugins, datapacks and resource packs
 - 3D modeling, rendering and computer vision
-
----
-
-## Featured Projects / 代表项目
-
-### [TerminalMC](https://github.com/BlockXe/TerminalMC_Paper_Plugin)
-
-`C++` `Java` `Paper` `TTY` `Network Protocol`
-
-**What if Minecraft could become a real terminal?**
-
-An experimental project that brings real system
-terminals into Minecraft through a native daemon,
-a custom communication protocol and a Paper plugin.
-
-Rather than simply displaying command output,
-TerminalMC aims to reproduce terminal behavior
-inside the Minecraft world.
-
-```text
-  Native Applications
-  PowerShell / Bash / TUI
-           |
-       PTY / ConPTY
-           |
-    C++ Native Daemon
-           |
-   Virtual Terminal Screen
-           |
-      MCTS Protocol
-           |
-     Java Paper Plugin
-           |
-  Minecraft Display Entities
-```
-
-- Cross-platform native backend for Windows and Linux
-- Virtual terminal screen and ANSI sequence processing
-- Custom MCTS communication protocol
-- Snapshot and incremental screen synchronization
-- In-world rendering using Minecraft display entities
-
-在 Minecraft 中运行真正的终端程序，
-而不仅仅是模拟一个终端界面。
-
-### Old Era / 旧时代
-
-`Minecraft` `Datapack` `World Generation`
-
-A project dedicated to restoring classic Minecraft
-content using modern Minecraft's technical capabilities.
-
-- Restoration of legacy achievements and recipes
-- Recreation of classic village generation
-- Reintroduction of selected legacy gameplay mechanics
-- Integration with modern vanilla gameplay
-
-在尽可能不影响现代原版游戏体验的前提下，
-让那些消失在历史版本中的内容重回 Minecraft。
-
-### [Install-Uninstall](https://github.com/BlockXe/Install-Uninstall)
-
-`C++` `Windows` `Win32` `Archived Project`
-
-An earlier native Windows installer and uninstaller
-project written in C++.
-
-An exploration of Windows desktop programming,
-embedded resources and software deployment.
 
 ---
 
@@ -211,3 +139,4 @@ Sometimes, the experiment itself is the fun part.
 🐟 摸鱼中 · Coding in progress...
 
 </div>
+
